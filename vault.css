@@ -1,0 +1,140 @@
+body {
+    background: linear-gradient(to right, rgb(17, 17, 17), rgb(64, 63, 63));
+    font-family: Georgia, serif;
+    color: white;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: white;
+    padding-left: 0;
+    margin: 0;
+}
+
+.mainSection {
+    display: grid;
+    margin-top: 0;
+    grid-template-columns: 1fr 2fr;
+    padding-top: 40px;
+}
+
+.leftSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 40px;
+    min-height: 90vh;
+}
+
+.leftSection p {
+    color: rgb(180, 180, 180);
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-style: italic;
+    font-weight: 300;
+    padding-left: 20px;
+}
+
+.shopBtn {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 12px 28px;
+    cursor: pointer;
+    font-size: 13px;
+    letter-spacing: 4px;
+    transition: background-color 0.3s, color 0.3s;
+    width: fit-content;
+    align-self: flex-start;
+    margin-left: 20px;
+}
+
+.shopBtn:hover {
+    background-color: white;
+    color: black;
+}
+
+.Categories {
+    font-size: x-large;
+    list-style: none;
+    text-decoration: none;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+    color: rgb(142, 142, 142);
+}
+
+.rightImages {
+    display: flex;
+    gap: 0;
+    align-items: stretch;
+}
+
+.rightImages img {
+    width: 50%;
+    height: 90vh;
+    object-fit: cover;
+    object-position: top;
+}
+
+.apContent {
+    color: rgb(51, 51, 51);
+    text-align: center;
+}
+
+.apContent h2 {
+    font-size: 60px;
+    font-weight: 900;
+    color: white;
+    letter-spacing: 3px;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+}
+
+.apContent p {
+    font-size: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+    color: rgb(204, 202, 202);
+    text-align: center;
+    font-family: sans-serif;
+    gap: 10px;
+}
+
+.approachSect {
+    padding: 80px 40px;
+    text-align: center;
+    background-color: transparent;
+}
+
+.Models {
+    display: flex;
+    gap: 16px;
+    align-items: start;
+}
+
+.Models img:nth-child(1) { margin-top: 80px; }
+.Models img:nth-child(2) { margin-top: 0px; }
+.Models img:nth-child(3) { margin-top: 100px; }
+.Models img:nth-child(4) { margin-top: 20px; }
+
+.Models img {
+    width: 25%;
+    height: 700px;
+    object-fit: cover;
+}
+
+.loginTitle {
+    font-weight: bold;
+    font-size: 16px;
+    margin: 0;
+}
+
+.signupText {
+    font-size: 12px;
+    text-align: center;
+    margin: 0;
+}

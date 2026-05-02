@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="cssforAll.css">
+    <link rel="stylesheet" href="Shop.css">
+</head>
+<body>
+
+    <header>
+        <div class="topBar">
+            <a href="homepage.html" class="logo">VAULT</a>
+            <form>
+                <div class="mb-3">
+                    <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Search for specific product" oninput="searchProducts()">
+                </div>
+            </form>
+            <div class="Tabi">
+                <div class="Profile">
+                    <a class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-user"></i>Profile</a>
+                    <ul class="dropdown-menu">
+                        <li class="Login">
+                            <p class="logTitle">Sign in</p>
+                            <input class="form-control form-control-sm" type="email" placeholder="Email" aria-label=".form-control-sm example">
+                            <input class="form-control form-control-sm" type="Password" placeholder="Password" aria-label=".form-control-sm example">
+                            <button class="loginBtn">Login</button>
+                            <p class="signup">Dont have an account? <a href="scraps.html">Sign Up</a></p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="dropdown">
+                    <a class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="fa-solid fa-cart-shopping"></i> Cart
+                    <span class="badge bg-danger" id="cartCount">0</span>
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" id="cartDropdown">
+                        <li class="cartEmpty">Your cart is empty</li>
+                    </ul>
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-bars"></i>
+                    </button>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="homepage.html">Home</a></li>
+                            <li><a class="dropdown-item" href="gotoShop.html">Shop</a></li>
+                            <li><a class="dropdown-item" href="aboutUs.html">About</a></li>
+                            <li><a class="dropdown-item" href="#">Contacts</a></li>
+                        </ul>
+                </div>
+            </div>
+        </div>
+        <div class="navIcons">
+            <div class="Icon"><i class="fa-solid fa-rotate-right"></i><span>Easy Returns</span></div>
+            <div class="Icon"><i class="fa-solid fa-truck"></i><span>Fast Delivery</span></div>
+            <div class="Icon"><i class="fa-solid fa-box"></i><span>Secure Packages</span></div>
+            <div class="Icon"><i class="fa-solid fa-shield"></i><span>Secure Payment</span></div>
+        </div>
+    </header>
+
+    <main>
+        <aside>
+            <h2 class="catTitle">CATEGORY</h2>
+            <div class="Categories">
+                <button onclick="filterCategory('all')">TREND</button>
+                <button onclick="filterCategory('top')">TOP</button>
+                <button onclick="filterCategory('bottom')">BOTTOM</button>
+                <button onclick="filterCategory('footwear')">FOOT WEAR</button>
+                <button onclick="filterCategory('accessories')">ACCESSORIES</button>
+            </div>
+            <div class="genderCat">
+                <button onclick="filterGender('men')">MEN</button>
+                <button onclick="filterGender('women')">WOMEN</button>
+            </div>
+        </aside>
+
+        <div class="productsGrid">
+            <div class="productCard" data-category="top" data-gender="men">
+                <img src="../images/damit.jpg" alt="Over sized Tee" onclick="selectProduct('Over sized Tee', 'Cotton', 300, 'damit.jpg')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productType">Cotton</span>
+                    <span class="productPrice">₱ 300.00</span>
+                    <p class="productName">Over sized Tee</p>
+                    <button class="addToCart" onclick="addToCart('Over sized Tee', 'Cotton', 300, 'damit.jpg')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="productCard" data-category="accessories" data-gender="men">
+                <img src="../images/belt.jpg" alt="Vault Belt" onclick="selectProduct('Vault Belt', 'Leather', 690, 'belt.jpg')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productType">Leather</span>
+                    <span class="productPrice">₱ 690.00</span>
+                    <p class="productName">Vault Belt</p>
+                    <button class="addToCart" onclick="addToCart('Vault Belt', 'Leather', 690, 'belt.jpg')">Add to Cart</button>
+                </div>
+            </div>
+            <div class="productCard" data-category="bottom" data-gender="men">
+                <img src="../images/jeans.jpg" alt="Jeans" onclick="selectProduct('Jeans', 'Cotton', 450, 'jeans.jpg')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productType">Cotton</span>
+                    <span class="productPrice">₱ 450.00</span>
+                    <p class="productName">Jeans</p>
+                    <button class="addToCart" onclick="addToCart('Jeans', 'Cotton', 450, 'jeans.jpg')">Add to Cart</button>
+                </div>
+            </div>
+            <div class="productCard" data-category="footwear" data-gender="men">
+                <img src="../images/shoes.jpg" alt="Converse Shoes" onclick="selectProduct('Converse Shoes', 'Leather', 1500, 'shoes.jpg')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productType">Cotton</span>
+                    <span class="productPrice">₱ 1500.00</span>
+                    <p class="productName">Converse Shoes</p>
+                    <button class="addToCart" onclick="addToCart('Converse Shoes', 'Leather', 1500, 'shoes.jpg')">Add to Cart</button>
+                </div>
+            </div>
+            <div class="productCard" data-category="top" data-gender="men">
+                <img src="../images/hoodie.jfif" alt="Blast Hoodie" onclick="selectProduct('Blast Hoodie', 'Cotton', 999, 'hoodie.jfif')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productPrice">₱ 999.00</span>
+                    <p class="productName">Blast Hoodie</p>
+                    <button class="addToCart" onclick="addToCart('Blast Hoodie', 'Cotton', 999, 'hoodie.jfif')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="productCard" data-category="bottom" data-gender="men">
+                <img src="../images/darkjeans.jfif" alt="Dark Jeans" onclick="selectProduct('Dark Jeans', 'Denim', 850, 'darkjeans.jfif')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productPrice">₱ 850.00</span>
+                    <p class="productName">Dark Jeans</p>
+                    <button class="addToCart" onclick="addToCart('Dark Jeans', 'Denim', 850, 'darkjeans.jfif')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="productCard" data-category="top" data-gender="women">
+                <img src="../images/sweater.jfif" alt="Knit Sweater" onclick="selectProduct('Knit Sweater', 'Wool', 750, 'sweater.jfif')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productPrice">₱ 750.00</span>
+                    <p class="productName">Knit Sweater</p>
+                    <button class="addToCart" onclick="addToCart('Knit Sweater', 'Wool', 750, 'sweater.jfif')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="productCard" data-category="top" data-gender="men">
+                <img src="../images/jacket.jfif" alt="Black Jacket" onclick="selectProduct('Black Jacket', 'Wool', 1200, 'jacket.jfif')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productPrice">₱ 1,200.00</span>
+                    <p class="productName">Black Jacket</p>
+                    <button class="addToCart" onclick="addToCart('Black Jacket', 'Wool', 1200, 'jacket.jfif')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="productCard" data-category="footwear" data-gender="men">
+                <img src="../images/boots.jfif" alt="Combat Boots" onclick="selectProduct('Combat Boots', 'Leather', 1500, 'boots.jfif')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productPrice">₱ 1,500.00</span>
+                    <p class="productName">Combat Boots</p>
+                    <button class="addToCart" onclick="addToCart('Combat Boots', 'Leather', 1500, 'boots.jfif')">Add to Cart</button>
+                </div>
+            </div>
+            <div class="productCard" data-category="bottom" data-gender="women">
+                <img src="../images/jeansforW.avif" alt="Women's Jeans" onclick="selectProduct('Women\'s Jeans', 'Denim', 650, 'jeansforW.avif')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productPrice">₱ 650.00</span>
+                    <p class="productName">Women's Jeans</p>
+                    <button class="addToCart" onclick="addToCart('Women\'s Jeans', 'Denim', 650, 'jeansforW.avif')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="productCard" data-category="top" data-gender="women">
+                <img src="../images/womenTop.png" alt="Green Cami Top" onclick="selectProduct('Green Cami Top', 'Polyester', 450, 'womenTop.png')" style="cursor: pointer;">
+                <div class="productInfo">
+                    <span class="productPrice">₱ 450.00</span>
+                    <p class="productName">Green Cami Top</p>
+                    <button class="addToCart" onclick="addToCart('Green Cami Top', 'Polyester', 450, 'womenTop.png')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </main>
+<footer>
+    <div class="footerLeft">
+        <p class="footerInfo">INFO</p>
+        <div class="fLinks">
+            <a href="">Pricing /</a>
+            <a href="aboutUs.html">About /</a>
+            <a href="">Contacts</a>
+        </div>
+    </div>
+    <div class="footerRight">
+        <h3>VAULT<br>COLLECTION</h3>
+    </div>
+    <div class="footerBottom">
+        <p>&copy; 2024 — copyright</p>
+        <p>privacy</p>
+    </div>
+</footer>
+
+<script src="vault.js"></script>
+</body>
+</html>

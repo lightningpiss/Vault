@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="cssforAll.css">
+    <link rel="stylesheet" href="vault.css">
+    
+    <title>Vault</title>
+</head>
+<body>
+    <header>
+        <div class="topBar">
+            <a href="homepage.html" class="logo">VAULT</a>
+            <form>
+                <div class="mb-3">
+                    <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Search for specific product">
+                </div>
+            </form>
+            <div class="Tabi">
+                <div class="Profile">
+                    <a class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"> <i class="fa-solid fa-user"></i>Profile</a>
+                    <ul class="dropdown-menu">
+                        <li class="Login">
+                            <p class="logTitle">Sign in</p>
+                            <input class="form-control form-control-sm" type="Email" placeholder="Email" aria-label=".form-control-sm example">
+                            <input class="form-control form-control-sm" type="Password" placeholder="Password" aria-label=".form-control-sm example">
+                            <button class="loginBtn">Login</button>
+                            <p class="signUp">Dont have an account? <a href="scraps.html">Sign Up</a></p>
+                        </li>
+                    </ul>
+                </div>
+            
+                <div class="dropdown">
+                    <a class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="fa-solid fa-cart-shopping"></i> Cart
+                    <span class="badge bg-danger" id="cartCount">0</span>
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end" id="cartDropdown">
+                        <li class="cartEmpty">Your cart is empty</li>
+                    </ul>
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-bars"></i>
+                    </button>
+                        <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="gotoShop.html">Shop</a></li>
+                        <li><a class="dropdown-item" href="aboutUs.html">About Us</a></li>
+                        <li><a class="dropdown-item" href="#">Contacts</a></li>
+                        </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="navIcons">
+            <div class="Icon"><i class="fa-solid fa-rotate-right"></i><span>Easy Returns</span></div>
+            <div class="Icon"><i class="fa-solid fa-truck"></i><span>Fast Delivery</span></div>
+            <div class="Icon"><i class="fa-solid fa-box"></i><span>Secure Packages</span></div>
+            <div class="Icon"><i class="fa-solid fa-shield"></i><span>Secure Payment</span></div>
+        </div>
+    </header>
+<main>
+    <section class="mainSection">
+        <div class="leftSection">
+            <h1>Vault<br>Collection</h1>
+            
+            <p style="color: whitesmoke;">Define Your Style</p>
+            <button class="shopBtn" onclick="window.location.href='gotoShop.html'">Shop</button>
+        </div>
+
+        <div class="rightImages">
+            <img src="../images/Photoshoot Model Poses.jpg" alt="">
+            <img src="../images/blackDudeM.jpg" alt="">
+        </div>
+    </section>
+    <section class="approachSect">
+    <hr>
+        <div class="apContent">
+            <h2>Vault<br><span>Collection's Approach</span></h2>
+            <p>At Vault, we fuse creativity with craftsmanship to create fashion that rises above trends and endures  through time. Every piece is thoughtfully designed and meticulously crafted to deliver exceptional quality and a refined finish.</p>
+        </div>
+        <br>
+        <br>
+        <br>
+        <div class="Models">
+    <img src="../images/runwayModel1.jpg" alt="M1">
+    <img src="../images/runwayModel2.jpg" alt="M2">
+    <img src="../images/runwayModel3.jpg" alt="M3">
+    <img src="../images/runwayModel4.jpg" alt="M4">
+</div>
+    </section>
+</main>
+<footer>
+    <div class="footerLeft">
+        <p class="footerInfo">INFO</p>
+        <div class="fLinks">
+            <a href="">Pricing /</a>
+            <a href="aboutUs.html">About /</a>
+            <a href="">Contacts</a>
+        </div>
+    </div>
+    <div class="footerRight">
+        <h3>VAULT<br>COLLECTION</h3>
+    </div>
+    <div class="footerBottom">
+        <p>&copy; 2024 — copyright</p>
+        <p>privacy</p>
+    </div>
+</footer>
+<script src="vault.js"></script>
+</body>
+
+
+</html>

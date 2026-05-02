@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.topBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background-color: white;
+}
+
+.logo {
+    color: rgb(13, 13, 13);
+    font-family: sans-serif;
+    font-size: 50px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.topBar form .form-control {
+    width: 500px;
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: 1px solid rgb(200, 200, 200);
+    outline: none;
+    font-size: 14px;
+    background-color: rgb(245, 245, 245);
+    color: black;
+}
+
+.topBar form .form-control:focus {
+    border-color: black;
+    background-color: white;
+    box-shadow: none;
+}
+
+.badge {
+    display: inline-block !important;
+    font-size: 11px !important;
+    padding: 4px 7px !important;
+    border-radius: 50% !important;
+}
+
+.Tabi {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+
+.Tabi a {
+    color: black;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 20px;
+}
+
+.Tabi .dropdown {
+    display: flex;
+    align-items: center;
+}
+
+.navIcons {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: black;
+    padding: 14px 40px;
+    color: white;
+    margin-bottom: 0;
+}
+
+.Icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.Icon i {
+    font-size: 20px;
+}
+
+.btn {
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    color: black;
+}
+
+.btn::after {
+    display: none;
+}
+
+.dropdown:hover {
+    cursor: pointer;
+}
+
+.Profile:hover {
+    cursor: pointer;
+}
+
+.Login {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 280px;
+}
+
+.logTitle {
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.Login input {
+    padding: 10px 12px;
+    border: 1px solid rgb(204, 204, 204);
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+    width: 100%;
+}
+
+.Login input:focus {
+    border-color: black;
+}
+
+.loginBtn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 2px;
+    width: 100%;
+}
+
+.loginBtn:hover {
+    background-color: #333;
+}
+
+.signUp {
+    font-size: 12px;
+    text-align: center;
+    color: gray;
+    margin: 0;
+}
+
+.signUp a {
+    color: black;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.mb-3 {
+    margin-top: 3%;
+}
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr 9fr;
+    grid-template-rows: 1fr auto;
+    background-color: #0a0a0a;
+    min-height: 200px;
+    padding: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footerInfo {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: rgb(100, 100, 100);
+    margin-bottom: 16px;
+}
+
+footer h3 {
+    font-size: 32px;
+    font-weight: 900;
+    color: white;
+    letter-spacing: 4px;
+    font-family: sans-serif;
+}
+
+.footerBottom {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: rgb(100, 100, 100);
+    margin-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 16px;
+}
+
+footer a {
+    color: rgb(160, 160, 160);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    transition: color 0.2s;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.footerLeft {
+    padding-top: 20px;
+}
+
+.footerRight {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    text-align: center;
+}
+
+.fLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+    font-size: 14px;
+}

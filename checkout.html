@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Checkout - Vault</title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+    <header>
+        <a href="gotoShop.html" class="logo">VAULT</a>
+    </header>
+
+    <main>
+        <div class="orderSummary">
+            <h2>Order Summary</h2>
+            <img id="productImage" src="" alt="Product">
+            <p id="productName"></p>
+            <p id="productType"></p>
+            <p id="productPrice"></p>
+        </div>
+
+        <div class="checkoutForm">
+            <h2>Your Information</h2>
+            <input type="text" id="customerName" placeholder="Full Name">
+            <input type="text" id="customerAddress" placeholder="Address">
+            <input type="text" id="customerContact" placeholder="Contact Number">
+            <select id="paymentMethod">
+                <option value="">Select Payment Method</option>
+                <option value="cod">Cash on Delivery</option>
+                <option value="gcash">GCash</option>
+            </select>
+            <button onclick="confirmOrder()">Confirm Order</button>
+        </div>
+    </main>
+
+    <script src="vault.js"></script>
+</body>
+</html>
