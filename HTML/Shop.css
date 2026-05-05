@@ -1,0 +1,139 @@
+body {
+    background: linear-gradient(to right, black, gray);
+    font-family: Georgia, serif;
+    color: white;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    min-height: 100vh;
+}
+
+aside {
+    padding: 40px 20px;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.catTitle {
+    font-size: 20px;
+    letter-spacing: 4px;
+    color: rgb(150, 150, 150);
+    margin-bottom: 24px;
+    font-weight: 400;
+}
+
+.Categories,
+.genderCat {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.Categories button,
+.genderCat button {
+    background: transparent;
+    border: 1px solid rgb(100, 100, 100);
+    color: rgb(180, 180, 180);
+    padding: 12px;
+    font-size: 13px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.Categories button:hover,
+.genderCat button:hover {
+    background-color: white;
+    color: black;
+}
+
+.Categories button.active,
+.genderCat button.active {
+    background-color: white;
+    color: black;
+}
+
+.productsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    padding: 40px;
+}
+
+.productCard {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    gap: 0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.productCard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.productCard img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.productInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 16px;
+}
+
+.productType {
+    display: none;
+}
+
+.productName {
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+    margin: 0;
+}
+
+.productPrice {
+    font-size: 14px;
+    color: black;
+    font-weight: 500;
+}
+
+.addToCart {
+    width: 100%;
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    margin-top: 0;
+    transition: background-color 0.3s;
+}
+
+.addToCart:hover {
+    background-color: rgb(51, 51, 51);
+    color: white;
+    border: none;
+}
+
+.dropdown-menu {
+    list-style: none;
+}

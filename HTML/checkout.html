@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Checkout - Vault</title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+<header>
+    <a href="gotoShop.html" class="logo">VAULT</a>
+</header>
+
+<main>
+    <div class="orderSummary">
+        <h2>Order Summary</h2>
+        <div id="checkoutItems"></div>
+        <div class="orderTotalRow">
+            <strong>Total</strong>
+            <strong id="checkoutTotal"></strong>
+        </div>
+    </div>
+
+    <div class="checkoutForm">
+        <h2>Your Information</h2>
+        <input type="text" id="customerName" placeholder="Full Name" autocomplete="off">
+        <span class="fieldError" id="errorName"></span>
+        <input type="text" id="customerAddress" placeholder="Address" autocomplete="off">
+        <span class="fieldError" id="errorAddress"></span>
+        <input type="tel" id="customerContact" placeholder="Contact Number" maxlength="11" oninput="this.value=this.value.replace(/[^0-9]/g,'')" autocomplete="off">
+        <span class="fieldError" id="errorContact"></span>
+        <select id="paymentMethod" onchange="toggleGcashField()">
+            <option value="">Select Payment Method</option>
+            <option value="cod">Cash on Delivery</option>
+            <option value="gcash">GCash</option>
+        </select>
+        <span class="fieldError" id="errorPayment"></span>
+        <div id="gcashField" style="display:none;">
+            <input type="tel" id="gcashNumber" placeholder="GCash Number" maxlength="11" oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+            <span class="fieldError" id="errorGcash"></span>
+        </div>
+        <button onclick="confirmOrder()">Confirm Order</button>
+    </div>
+</main>
+
+<script src="vault.js"></script>
+</body>
+</html>

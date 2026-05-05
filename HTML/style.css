@@ -1,0 +1,35 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: #0f172a;
+color: #f1f5f9;
+}
+
+header {
+text-align: center;
+padding: 50px 20px;
+background: #1e293b;
+}
+
+.profile {
+display: flex;
+align-items: center;
+gap: 20px;
+padding: 40px;
+}
+
+.profile img {
+width: 150px;
+border-radius: 50%;
+
+}
+
+.skills {
+padding: 40px;
+}
+
+footer {
+text-align: center;
+padding: 20px;
+background: #1e293b;
+}
